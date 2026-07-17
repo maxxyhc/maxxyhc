@@ -12,7 +12,7 @@ Personal Website: [maxxyhc.github.io](https://maxxyhc.github.io/)
 - I'm currently building **CoinHabi**, a private portfolio & money-habit tracker — multi-currency portfolios, Excel import, multi-language UI, and an iOS app built with Capacitor.
 - I believe serious tools deserve playful design — CoinHabi has a financial-health pet that grows with your saving habits.
 - My data science work spans deep learning (PyTorch), AI agent workflows (LangGraph + Claude), and graph databases (Neo4j).
-- Languages: English and Chinese (Mandarin).
+
 <!-- Fun fact: 補一個你的趣事 :) -->
 
 <h2>Skills:</h2>
