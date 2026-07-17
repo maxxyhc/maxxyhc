@@ -49,8 +49,6 @@ Personal Website: [maxxyhc.github.io](https://maxxyhc.github.io/)
 
 - [Predicting the Competitive Region of League of Legends](https://github.com/maxxyhc/Predicitng-region-of-LOL)
 - [Bikewatching — Interactive Geospatial Bike Map](https://maxxyhc.github.io/bikewatching/)
-- [2ndCarChain — Blockchain Second-hand Car Marketplace](https://github.com/maxxyhc/2ndCarChain)
-- [DSC106 Data Visualization Portfolio](https://maxxyhc.github.io/DSC106_portfolio/)
 
 <h2>Education:</h2>
 
